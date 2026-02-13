@@ -10,7 +10,7 @@ Extract the file.
 
 Unzip the UE4SS archive into `(GameInstallDir)\Astro\Binaries\Win64\`
 
-[Example of an installation of UE4SS on the Steam version of the game:](https://www.google.com/search?q=https://tree.nathanfriend.com/%3Fs%3D(%2527optiQs!(%2527fancy!true~fullPath8~trail9gSlash8~rootDot8)~V(%2527V%25272Steam2steamapps2commQ2ASTRONEER2Z%2520AstroXB9ariesX%2520W964X3ue4ss*7jML_GenericFunctiQj7LoadkCheatManagerJCQsoleJKeyb9ds5L9eTrace75shared5SplitScreen7*IYHI.log0HI-sett9gs.9i03Astro-W964-Shipp9g.exe03dwmapiYCQfigXCQtentXPlug9s2%2527)~versiQ!%25271%2527)*XH0Z32%255C%255CH%25205*%25207Mod8!false9inH3%2520IUE4SSJEnablkQonVsource!X20Y.dll0Z%255Cnjs5BPker75%2501kjZYXVQJIH9875320*)
+Example of an installation of UE4SS on the Steam version of the game:
 ```
 \Steam\steamapps\common\ASTRONEER\
 └── Astro\
