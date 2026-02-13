@@ -1,5 +1,3 @@
-# Installation
-
 # ⚙️ UE4SS v3 experimental (requirement)
 
 ## 📥 Download the latest experimental version of UE4SS
@@ -90,7 +88,7 @@ MinorVersion = 27
 
 5. Save the file and restart the game.
 
-### Command-line pop-up window (optional)
+## 🖥️ Command-line pop-up window (optional)
 
 Some mods may display a (black) command-line pop-up window. This is the case with the TerrainTool mod. To avoid this, enable the console:
 
@@ -109,16 +107,17 @@ GuiConsoleVisible = 0
 - [https://docs.ue4ss.com/dev/installation-guide.html (Official Installation Guide)](https://docs.ue4ss.com/dev/installation-guide.html)  
 - [UE4SS Discord Server Invite](https://discord.gg/7qhRGHF9Tt)
 
-# How to install a mod
+# 🧩 How to install a mod
 
 Go to the "FILES" tab. Under "Main files", download the "normal" version.
 
 **Note:** Do not download the PAK version if it exists. That version only contains a single `.pak` file specifically designed for "AstroModLoader Classic" and will not work for a manual installation.
 
 **Example:**
-![example](https://i.imgur.com/yXqYoQX.png)
 
-## Steam version
+<img width="1057" height="494" alt="example" src="https://github.com/user-attachments/assets/ca108d3e-5328-42b9-8c41-f3d785499251" />
+
+## 🎮 Steam version
 
 Unzip the mod archive into `(GameInstallDir)\Astro\Binaries\Win64\ue4ss\Mods\`
 
@@ -127,6 +126,7 @@ Right click on the game > Manage > Browse local files.
 
 You can copy `options.example.lua` (if exists) to `options.lua` otherwise it will be automatically copied on first run.
 
-# How to update the mod
+# 🔄 How to update a mod
 
 If there is an `options.lua` file in the mod and if you already have an older version of the mod installed, delete your existing `options.lua` file or merge it with the new one.
+
