@@ -14,8 +14,9 @@ Some Astroneer mods require UE4SS to function. The Astroneer extension for Vorte
 
 Click the "Vortex" button if exists or go to the "FILES" tab on the mod page and click the "Mod manager download" button.
 
+📝 Note: Do not download the PAK version if it exists.  
+That version only contains a single `.pak` file specifically designed for "AstroModLoader Classic" and will not work for a manual installation.
+
 The "Vortex" button:
 
 <img width="1297" height="209" alt="Image 002" src="https://github.com/user-attachments/assets/ed7cf70d-87a9-48bf-ab7c-38fc99470080" />
-
-📝 Note: Do not download the PAK version if it exists. That version only contains a single `.pak` file specifically designed for "AstroModLoader Classic" and will not work for a manual installation.
