@@ -36,7 +36,7 @@ Example of an installation of UE4SS on the Steam version of the game:
     └── Plugins\
 ```
 
-## 🏢 Windows Store/Xbox Pass version
+### 🏢 Windows Store/Xbox Pass version
 
 This specific guide for the Windows Store/Xbox version has not been verified. Some steps or folder paths may be incorrect. Use at your own risk.
 
